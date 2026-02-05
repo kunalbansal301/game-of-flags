@@ -1,0 +1,42 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.flag{
+  margin: 20px;
+  width: 11em;
+  line-height: 8em;
+  display: inline-block;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 3em;
+  font-weight: 500;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.correct {
+  color: #10b981;
+  background: linear-gradient(135deg, #d4fc79 0%, #96f51b 100%);
+  font-weight: 700;
+  animation: pulse 0.6s ease;
+}
+
+.incorrect {
+  color: #ef4444;
+  background: #fee2e2;
+  animation: shake 0.5s ease;
+}
+.flag:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+.flag:active {
+  transform: translateY(-4px);
+}
+
